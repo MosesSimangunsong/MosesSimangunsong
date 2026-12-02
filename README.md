@@ -6,7 +6,7 @@
 
 Welcome to my page!
 I'm **Moses Romulus Simangunsong**, an Informatics undergraduate at 🇮🇩 **Institut Teknologi Del**, Toba, North Sumatra, Indonesia.
-I enjoy building end-to-end products — from REST APIs and microservices to web, mobile, and WebGIS applications.
+I enjoy building end-to-end products from REST APIs and microservices to web, mobile, and WebGIS applications.
 
 - 💼 Currently interning as a **Fullstack Developer** at **PT Moonlay**
 - 🍎 Alumni of **Apple Developer Academy @ Infinite Learning** (Foundation Program)
