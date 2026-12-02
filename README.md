@@ -15,12 +15,9 @@ I enjoy building end-to-end products — from REST APIs and microservices to web
 - 🏛️ Chairperson of Commission C, Student Consultative Assembly — IT Del
 - 🎓 GPA **3.60 / 4.00**
 
-<!--
-Tambahkan tombol Email & LinkedIn dengan menghapus tanda komentar ini dan mengganti placeholder:
-  <a href="mailto:YOUR_EMAIL@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
--->
 <p>
+  <a href="mailto:simangunsongmoses21@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/moses-simangunsong/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="https://github.com/MosesSimangunsong"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 </p>
 
