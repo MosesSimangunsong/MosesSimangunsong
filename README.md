@@ -10,9 +10,7 @@ I enjoy building end-to-end products — from REST APIs and microservices to web
 
 - 🔭 Currently working on **Aurora** (ReactJS + TypeScript, Go Echo, PostgreSQL, Keycloak, Python AI services)
 - 🌱 Exploring geospatial systems (PostGIS, Leaflet, Google Earth Engine) and applied AI
-- 🧑‍🏫 Teaching Assistant for Computer Architecture & Organization and Probability & Statistics
 - 🍎 Alumni of **Apple Developer Academy @ Infinite Learning** (Foundation Program)
-- 🏛️ Chairperson of Commission C, Student Consultative Assembly — IT Del
 - 🎓 GPA **3.60 / 4.00**
 
 <p>
