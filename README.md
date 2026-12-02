@@ -6,12 +6,10 @@
 
 Welcome to my page!
 I'm **Moses Romulus Simangunsong**, an Informatics undergraduate at 🇮🇩 **Institut Teknologi Del**, Toba, North Sumatra, Indonesia.
-I enjoy building end-to-end products — from REST APIs and microservices to web, mobile, and WebGIS applications — and I'm currently working as a **Fullstack Engineer** on **Aurora**, a multi-company workforce capacity planning platform.
+I enjoy building end-to-end products — from REST APIs and microservices to web, mobile, and WebGIS applications.
 
-- 🔭 Currently working on **Aurora** (ReactJS + TypeScript, Go Echo, PostgreSQL, Keycloak, Python AI services)
-- 🌱 Exploring geospatial systems (PostGIS, Leaflet, Google Earth Engine) and applied AI
+- 💼 Currently interning as a **Fullstack Developer** at **PT Moonlay**
 - 🍎 Alumni of **Apple Developer Academy @ Infinite Learning** (Foundation Program)
-- 🎓 GPA **3.60 / 4.00**
 
 <p>
   <a href="mailto:simangunsongmoses21@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
@@ -80,7 +78,6 @@ I enjoy building end-to-end products — from REST APIs and microservices to web
 
 | Project | Description | Tech Stack |
 | --- | --- | --- |
-| 🧭 **Aurora** | Multi-company platform integrating employee, project, pipeline, allocation, time-tracking & financial data for workforce capacity planning | React · TypeScript · Vite · Go Echo · PostgreSQL · Keycloak · Python AI |
 | 🌿 **MANGROVE-EYE** | Satellite-based mangrove monitoring WebGIS with change-hotspot mapping, field validation, audit logs & PDF reports *(Team Lead)* | Laravel · React · Inertia · PostGIS · Leaflet · Google Earth Engine |
 | 💧 **E-Matelik** | WebGIS for Subak irrigation monitoring with QR checkpoints, GPS, photo evidence & Pekaseh verification *(Team Lead)* | Laravel · React · Inertia |
 | 📦 **SiagaPasok** | Supply coordination platform for cooperatives — Safe Supply, shortfall detection, maker-checker approvals & audit trails | Laravel · React · Inertia · PostgreSQL · Tailwind |
